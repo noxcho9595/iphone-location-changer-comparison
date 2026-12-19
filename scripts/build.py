@@ -150,8 +150,8 @@ TOOLS = [
   needs_computer="yes (Mac)", needs_jailbreak="no", runs_on_iphone_itself="no (controlled from Xcode on a Mac)",
   min_ios=U, supported_ios="Apple documents Core Location playback in the Xcode debugger, scheme editor and test plans; iOS support depends on the Xcode release. iOS 27 is not named on the pages checked.", android_support="no",
   works_on_mobile_data=U, route_support="yes (GPX waypoints with optional time elements)", joystick_support="no", gpx_import="yes",
-  pricing_model="included with macOS / Apple Developer tools; no paid pass required", cheapest_paid_option="none listed", price_currency="",
-  refund_policy_summary="not applicable (no paid pass required)",
+  pricing_model="Mac App Store download (Apple Developer tools, zero cost)", cheapest_paid_option="none listed", price_currency="",
+  refund_policy_summary="not applicable (Mac App Store download, zero cost)",
   notes="Developer workflow. The iPhone must be available to the Mac. Documented controls apply to the app running from Xcode. GPX route and track tags are not supported; waypoint tags are. Developer Mode is Apple's switch for development-signed software.",
   official_url="https://help.apple.com/xcode/mac/current/en.lproj/dev1b4074150.html", sources=["xcode-debugger","xcode-scheme","xcode-tests","apple-developer-mode"], verification="vendor_page_rechecked"),
 ]
