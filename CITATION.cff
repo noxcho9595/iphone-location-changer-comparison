@@ -6,17 +6,19 @@ abstract: >-
   Side-by-side facts about iPhone location changer tools (computer requirement,
   jailbreak, supported iOS, mobile data, routes, joystick, GPX, pricing and
   refund policy), each taken from the vendor's public pages with a source URL
-  and check date. Made by Roam (roamlocation.com), one of the tools listed.
+  and check date. Includes a human-readable comparison of GPS methods on
+  iOS 27 or newer. Made by Roam Location (roamlocation.com), one of the tools
+  listed.
 authors:
   - name: "Roam - roamlocation.com"
     website: "https://roamlocation.com/"
-version: "1.0.0"
-date-released: "2026-11-16"
+version: "1.1.0"
+date-released: "2026-12-19"
 license: CC-BY-4.0
 url: "https://roamlocation.com/guides/best-iphone-location-changer"
 keywords:
   - iphone location changer
-  - ios location spoofer
+  - ios location
   - gps location
   - comparison
   - dataset
